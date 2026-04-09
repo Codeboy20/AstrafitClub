@@ -61,19 +61,19 @@ export default function Home() {
               <img
                 src={heroGym}
                 alt="Premium gym training session"
-                className="theme-photo h-[25rem] rounded-[2rem] object-cover sm:h-[30rem] lg:h-[36rem]"
+                className="theme-photo h-[19rem] rounded-[1.7rem] object-cover sm:h-[30rem] sm:rounded-[2rem] lg:h-[36rem]"
                 loading="eager"
                 fetchPriority="high"
                 decoding="async"
               />
-              <div className="glass-surface absolute bottom-7 left-7 right-7 rounded-[1.8rem] px-5 py-5">
+              <div className="glass-surface mt-3 rounded-[1.4rem] px-4 py-4 sm:absolute sm:bottom-7 sm:left-7 sm:right-7 sm:mt-0 sm:rounded-[1.8rem] sm:px-5 sm:py-5">
                 <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
                   <div>
                     <p className="text-faint text-xs uppercase tracking-[0.26em]">Signature result</p>
-                    <p className="font-display mt-2 text-2xl sm:text-3xl">Visible transformation in 12 weeks</p>
+                    <p className="font-display mt-2 text-xl sm:text-3xl">Visible transformation in 12 weeks</p>
                   </div>
                   <div className="text-left sm:text-right">
-                    <p className="accent-text text-3xl font-semibold">+92%</p>
+                    <p className="accent-text text-2xl font-semibold sm:text-3xl">+92%</p>
                     <p className="text-faint mt-1 text-sm">member retention</p>
                   </div>
                 </div>
@@ -138,37 +138,71 @@ export default function Home() {
         </Reveal>
       </section>
 
-      <section className="relative section-pad overflow-hidden">
-        <img
-          src={clubWide}
-          alt="Premium club atmosphere"
-          className="absolute inset-0 h-full w-full object-cover"
-          loading="lazy"
-          decoding="async"
-        />
-        <div className="overlay-band absolute inset-0" />
-        <Reveal className="shell relative z-10 grid gap-16 lg:grid-cols-[1fr_auto] lg:items-end">
-          <div className="max-w-2xl">
+      <section className="section-pad overflow-hidden">
+        <Reveal className="shell sm:hidden">
+          <div className="media-frame">
+            <img
+              src={clubWide}
+              alt="Premium club atmosphere"
+              className="theme-photo h-56 object-cover object-center"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div className="mt-8">
             <p className="eyebrow mb-4">Atmosphere</p>
-            <h2 className="font-display text-4xl leading-tight sm:text-5xl">
+            <h2 className="font-display text-4xl leading-tight">
               Built for disciplined mornings, sharp evening sessions, and members who expect something premium.
             </h2>
-          </div>
-          <div className="grid gap-6 sm:grid-cols-3 lg:grid-cols-1">
-            <div>
-              <p className="text-faint text-sm uppercase tracking-[0.28em]">Recovery zone</p>
-              <p className="mt-2 text-lg text-soft">Mobility, stretch, and cooldown rituals</p>
-            </div>
-            <div>
-              <p className="text-faint text-sm uppercase tracking-[0.28em]">Lighting</p>
-              <p className="mt-2 text-lg text-soft">Clean, moody, and focus-driven</p>
-            </div>
-            <div>
-              <p className="text-faint text-sm uppercase tracking-[0.28em]">Community</p>
-              <p className="mt-2 text-lg text-soft">High standards without intimidation</p>
+            <div className="mt-8 grid gap-5">
+              <div>
+                <p className="text-faint text-sm uppercase tracking-[0.28em]">Recovery zone</p>
+                <p className="mt-2 text-lg text-soft">Mobility, stretch, and cooldown rituals</p>
+              </div>
+              <div>
+                <p className="text-faint text-sm uppercase tracking-[0.28em]">Lighting</p>
+                <p className="mt-2 text-lg text-soft">Clean, moody, and focus-driven</p>
+              </div>
+              <div>
+                <p className="text-faint text-sm uppercase tracking-[0.28em]">Community</p>
+                <p className="mt-2 text-lg text-soft">High standards without intimidation</p>
+              </div>
             </div>
           </div>
         </Reveal>
+
+        <div className="relative hidden sm:block">
+          <img
+            src={clubWide}
+            alt="Premium club atmosphere"
+            className="absolute inset-0 h-full w-full object-cover"
+            loading="lazy"
+            decoding="async"
+          />
+          <div className="overlay-band absolute inset-0" />
+          <Reveal className="shell relative z-10 grid gap-16 lg:grid-cols-[1fr_auto] lg:items-end">
+            <div className="max-w-2xl">
+              <p className="eyebrow mb-4">Atmosphere</p>
+              <h2 className="font-display text-4xl leading-tight sm:text-5xl">
+                Built for disciplined mornings, sharp evening sessions, and members who expect something premium.
+              </h2>
+            </div>
+            <div className="grid gap-6 sm:grid-cols-3 lg:grid-cols-1">
+              <div>
+                <p className="text-faint text-sm uppercase tracking-[0.28em]">Recovery zone</p>
+                <p className="mt-2 text-lg text-soft">Mobility, stretch, and cooldown rituals</p>
+              </div>
+              <div>
+                <p className="text-faint text-sm uppercase tracking-[0.28em]">Lighting</p>
+                <p className="mt-2 text-lg text-soft">Clean, moody, and focus-driven</p>
+              </div>
+              <div>
+                <p className="text-faint text-sm uppercase tracking-[0.28em]">Community</p>
+                <p className="mt-2 text-lg text-soft">High standards without intimidation</p>
+              </div>
+            </div>
+          </Reveal>
+        </div>
       </section>
 
       <section id="trainers" className="section-pad">

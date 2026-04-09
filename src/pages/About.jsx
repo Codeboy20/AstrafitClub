@@ -80,19 +80,20 @@ export default function About() {
         </Reveal>
       </section>
 
-      <section className="relative section-pad overflow-hidden">
-        <img
-          src={clubWide}
-          alt="Gym training visual"
-          className="absolute inset-0 h-full w-full object-cover"
-          loading="lazy"
-          decoding="async"
-        />
-        <div className="overlay-band absolute inset-0" />
-        <Reveal className="shell relative z-10">
-          <div className="max-w-2xl">
+      <section className="section-pad overflow-hidden">
+        <Reveal className="shell sm:hidden">
+          <div className="media-frame">
+            <img
+              src={clubWide}
+              alt="Gym training visual"
+              className="theme-photo h-56 object-cover object-center"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div className="mt-8 max-w-2xl">
             <p className="eyebrow mb-4">Space & Mood</p>
-            <h2 className="font-display text-4xl leading-tight sm:text-5xl">
+            <h2 className="font-display text-4xl leading-tight">
               The brand now feels cinematic without depending on unreadable dark overlays.
             </h2>
             <p className="mt-6 text-lg leading-8 text-soft">
@@ -100,6 +101,28 @@ export default function About() {
             </p>
           </div>
         </Reveal>
+
+        <div className="relative hidden sm:block">
+          <img
+            src={clubWide}
+            alt="Gym training visual"
+            className="absolute inset-0 h-full w-full object-cover"
+            loading="lazy"
+            decoding="async"
+          />
+          <div className="overlay-band absolute inset-0" />
+          <Reveal className="shell relative z-10">
+            <div className="max-w-2xl">
+              <p className="eyebrow mb-4">Space & Mood</p>
+              <h2 className="font-display text-4xl leading-tight sm:text-5xl">
+                The brand now feels cinematic without depending on unreadable dark overlays.
+              </h2>
+              <p className="mt-6 text-lg leading-8 text-soft">
+                Full-width imagery, controlled overlays, and theme-safe typography keep the page polished in both light and dark mode.
+              </p>
+            </div>
+          </Reveal>
+        </div>
       </section>
     </>
   );

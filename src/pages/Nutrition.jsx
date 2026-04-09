@@ -37,24 +37,25 @@ export default function Nutrition() {
         </Reveal>
       </section>
 
-      <section className="relative section-pad overflow-hidden">
-        <img
-          src={nutritionScene}
-          alt="Nutrition planning visual"
-          className="absolute inset-0 h-full w-full object-cover"
-          loading="lazy"
-          decoding="async"
-        />
-        <div className="overlay-band absolute inset-0" />
-        <Reveal className="shell relative z-10">
-          <div className="max-w-2xl">
+      <section className="section-pad overflow-hidden">
+        <Reveal className="shell sm:hidden">
+          <div className="media-frame">
+            <img
+              src={nutritionScene}
+              alt="Nutrition planning visual"
+              className="theme-photo h-56 object-cover object-center"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div className="mt-8 max-w-2xl">
             <p className="eyebrow mb-4">Sample Day</p>
-            <h2 className="font-display text-4xl leading-tight sm:text-5xl">
+            <h2 className="font-display text-4xl leading-tight">
               Show a sample plan like a lifestyle blueprint, not a hospital chart.
             </h2>
           </div>
 
-          <div className="mt-12 grid gap-6 lg:grid-cols-2">
+          <div className="mt-10 grid gap-6">
             {sampleMeals.map((item) => (
               <div key={item.time} className="glass-surface rounded-[1.7rem] p-6">
                 <p className="accent-text text-sm uppercase tracking-[0.26em]">{item.time}</p>
@@ -64,6 +65,35 @@ export default function Nutrition() {
             ))}
           </div>
         </Reveal>
+
+        <div className="relative hidden sm:block">
+          <img
+            src={nutritionScene}
+            alt="Nutrition planning visual"
+            className="absolute inset-0 h-full w-full object-cover"
+            loading="lazy"
+            decoding="async"
+          />
+          <div className="overlay-band absolute inset-0" />
+          <Reveal className="shell relative z-10">
+            <div className="max-w-2xl">
+              <p className="eyebrow mb-4">Sample Day</p>
+              <h2 className="font-display text-4xl leading-tight sm:text-5xl">
+                Show a sample plan like a lifestyle blueprint, not a hospital chart.
+              </h2>
+            </div>
+
+            <div className="mt-12 grid gap-6 lg:grid-cols-2">
+              {sampleMeals.map((item) => (
+                <div key={item.time} className="glass-surface rounded-[1.7rem] p-6">
+                  <p className="accent-text text-sm uppercase tracking-[0.26em]">{item.time}</p>
+                  <h3 className="font-display mt-3 text-2xl">{item.meal}</h3>
+                  <p className="mt-3 text-base leading-8 text-soft">{item.note}</p>
+                </div>
+              ))}
+            </div>
+          </Reveal>
+        </div>
       </section>
 
       <section className="section-pad">
